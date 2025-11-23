@@ -1,1 +1,37 @@
-streamlit
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data visualization
+plotly>=5.18.0
+altair>=5.0.0
+
+# Image processing and QR codes
+Pillow>=10.0.0
+qrcode>=7.4.0
+
+# Date and time handling
+python-dateutil>=2.8.2
+
+# Email support
+secure-smtplib>=0.1.1
+
+# File handling and compression
+openpyxl>=3.1.2
+XlsxWriter>=3.1.0
+
+# Data validation
+email-validator>=2.0.0
+
+# Security
+cryptography>=41.0.0
+bcrypt>=4.0.0
+
+# Optional - for enhanced UI
+streamlit-option-menu>=0.3.0
+streamlit-calendar>=1.1.0
+streamlit-authenticator>=0.2.0
+
+# Optional - for PDF reports
+reportlab>=4.0.0
